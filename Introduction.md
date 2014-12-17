@@ -1,6 +1,3 @@
-# Microweber
-## Developer Guide
-
 Microweber is a multi-featured extendable open source content management system based on the robust [Laravel Framework](http://laravel.com/). It empowers regular users and programmers to make websites with ease. Some feature highlights:
 
           Business Owners | Developers
