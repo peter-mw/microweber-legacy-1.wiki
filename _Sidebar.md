@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/peter-mw/test/wiki/Introduction)
+* [Introduction](https://github.com/peter-mw/test/wiki)
 * Getting Started
   * [Requirements](https://github.com/peter-mw/test/wiki/Requirements)
   * [Installation](https://github.com/peter-mw/test/wiki/Installation)
